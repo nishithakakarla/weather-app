@@ -1,0 +1,160 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ===== COMMON CONTAINER ===== */
+.page-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.add-btn {
+  background-color: #4caf50;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.edit-btn {
+  background-color: #2196f3;
+  color: white;
+  margin-right: 8px;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  margin-top: 6px;
+  color: white;
+}
+
+/* ===== TABLE (GetUsers) ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #222;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* ===== FORM (EditUsers) ===== */
+.form-container {
+  text-align: center;
+}
+
+.form-container h1 {
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  width: 70%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  background-color: #673ab7;
+  color: white;
+  margin-top: 15px;
+  width: 150px;
+}
+
+/* ===== ERROR PAGE ===== */
+.error-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.error-page img {
+  max-width: 400px;
+  width: 90%;
+}
+.page-container {
+  width: 90%;
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container {
+  text-align: center;
+}
+
+.form-container h1 {
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  width: 70%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  background-color: #4caf50;
+  color: white;
+  margin-top: 15px;
+  width: 150px;
+}
+/* ===== OPERATIONS BUTTON ALIGNMENT ===== */
+td:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;   /* space between buttons */
+}
+
+/* Remove vertical spacing that breaks line */
+.delete-btn {
+  margin-top: 0;
+}
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+}

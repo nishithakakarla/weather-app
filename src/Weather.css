@@ -1,0 +1,95 @@
+/* Sky background (previous image) */
+.weather-app {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1501630834273-4b5604d2ee31")
+    no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  position: relative;
+}
+
+/* Light blur overlay */
+.weather-app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Forecast box (highlighted) */
+.weather-card {
+  position: relative;
+  background: #ffffff;
+  width: 350px;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  /* box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35); */
+  box-shadow: inset 0px 0px 5px gray,inset 0px 0px 10px lightgray,0px 0px 15px gray;
+}
+
+/* Title */
+.weather-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search section */
+.search-section {
+  display: flex;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e90ff;
+  color: white;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #0f6fdc;
+}
+
+/* Error */
+.error-msg {
+  margin-top: 12px;
+  color: red;
+  font-weight: bold;
+}
+
+/* Weather info */
+.weather-info {
+  margin-top: 25px;
+}
+
+.city-name {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.temperature {
+  font-size: 46px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #1e90ff;
+}
+
+.description {
+  font-size: 18px;
+  text-transform: capitalize;
+  color: #555;
+}

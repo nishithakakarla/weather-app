@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Gojo",
+      "username": "gojo_satoru",
+      "rank": 2,
+      "email": "gojo@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Eren",
+      "username": "eren_yeager",
+      "rank": 1,
+      "email": "erenmikasa@gamail.com"
+    },
+    {
+      "id": "3",
+      "name": "Luffy",
+      "username": "monkey d luffy",
+      "rank": 3,
+      "email": "luffypirate@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Sukuna",
+      "username": "sukuna",
+      "rank": 4,
+      "email": "sukuna@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Dazai",
+      "username": "dazai osamu",
+      "rank": 5,
+      "email": "Dazai@gmail.com"
+    }
+  ]
+}
